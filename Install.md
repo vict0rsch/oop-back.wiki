@@ -40,6 +40,32 @@ oop-back (oop_venv) $ pip install -r requirements.txt
 
 **Bravo**! You now have a new folder called `oop_venv` containing all the python dependencies we'll need
 
+### Autoenv
+
+Notice that in the repo there is a `.env` file. `autoenv` will run it when you **enter** this directory. As this file's first line is `source oop_venv/bin/activate`, you do not have to manually `source activate` the virtualenv everytime you decide to work on *OOP*! 
+
+The first time you enter the repo you'll see this warning:
+
+```
+autoenv:
+autoenv: WARNING:
+autoenv: This is the first time you are about to source /Users/victor/Documents/OpenOwnershipProject/goop/oop-back/.env:
+autoenv:
+autoenv:     --- (begin contents) ---------------------------------------
+autoenv:     source oop_venv/bin/activate
+autoenv:     export FLASK_APP="run.py"
+autoenv:     export SECRET="some-very-long-string-of-random-characters-CHANGE-TO-YOUR-LIKING"
+autoenv:     export APP_SETTINGS="config.DevelopmentConfig"
+autoenv:     export DATABASE_URL="postgresql://localhost/oop_dev"
+autoenv:
+autoenv:     --- (end contents) -----------------------------------------
+autoenv:
+autoenv: Are you sure you want to allow this? (y/N)
+```
+Just say `y`.
+
+Be aware however that you do have to run `$ deactivate` to leave the virtualenv.
+
 ## Issues
 
 ### Anaconda
