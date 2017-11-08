@@ -14,3 +14,8 @@
 * SQLAlchemy
 * PostgreSQL
 * Redis
+
+### Flask-Admin
+
+[Authentification example using Flask-Security](http://examples.flask-admin.org/)
+* [Github](https://github.com/flask-admin/flask-admin/tree/master/examples/auth/)
