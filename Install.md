@@ -30,20 +30,33 @@ location/to/oop-back/oop_venv/bin/python
 
 oop-back (oop_venv) $ which pip
 location/to/oop-back/oop_venv/bin/pip
-
+```
 
 Finally, install packages:
+
 ```
 oop-back (oop_venv) $ pip install -r requirements.txt
 ```
-**Bravo**! You now have a new folder called `oop_venv` containing all the python dependencies we'll need
 
-## Checks
+**Bravo**! You now have a new folder called `oop_venv` containing all the python dependencies we'll need
 
 ## Issues
 
 ### Anaconda
-UserWarning: Attempting to work in a virtualenv. If you encounter problems, please install IPython inside the virtualenv.
 
-### Anaconda3
-no pip
+If, running `ipython` or another command you see : 
+
+> UserWarning: Attempting to work in a virtualenv. If you encounter problems, please install IPython inside the virtualenv.
+
+It means litterally what's written: the `ipython` which is running is not the virtualenv's one but your global Anaconda one. If you ran the installation steps above, try deactivating and reactivating the environment and check that the command you're running is indeed installed *via* the virtualenv's `pip`
+
+##### No `ensurepip`
+If you are using Anaconda, you may see the following issue when running `python -m venv oop_venv` :
+
+> Error: Command '['some/location/oop-back/oop_venv/bin/python', '-Im', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+
+This message means `ensurepip` is not installed as a python package. The fix is easy: the virtualenv was duely created but without pip because python could not "ensure" its presence. You have to manually install pip as explained : [https://stackoverflow.com/questions/38524856/anaconda-3-for-linux-has-no-ensurepip](https://stackoverflow.com/questions/38524856/anaconda-3-for-linux-has-no-ensurepip). Be careful to have `oop_venv` activated so that the `python` interpreter you use is the virtualenv's not your global one when running `python get-pip.py`
+
+
+
+
