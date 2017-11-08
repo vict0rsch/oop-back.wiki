@@ -22,7 +22,15 @@ Then run
 ```
 [...]/oop-back $ source ./oop_venv/bin/activate
 ```
-Your command prompt shoud have changed, displaying now `(oop_venv)` somewhere. You should also check that python and pip have been changed to the virtualenv's versions not your global ones (`which python` -> `blabla/oop_venv/bin/python`, `which pip` -> `blabla/oop_venv/bin/pip`). If not, see **Issues**.
+Your command prompt shoud have changed, displaying now `(oop_venv)` somewhere. You should also check that python and pip have been changed to the virtualenv's versions not your global ones (if not, see **Issues**):
+
+```
+[...]/oop-back (oop_venv) $ which python
+[...]/oop_venv/bin/python
+
+[...]/oop-back (oop_venv) $ which pip
+[...]/oop_venv/bin/pip
+
 
 Finally, install packages:
 ```
