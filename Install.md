@@ -1,6 +1,6 @@
 # Outline
 
-This project uses python 3.6
+This project uses python 3.4.3
 
 The only required step is to install packages listed in `requirements.txt`. I however highly recommend you work inside a virtual environment.
 
@@ -14,7 +14,7 @@ The only required step is to install packages listed in `requirements.txt`. I ho
 
 Get the repo (clone/fork/download) and go there.
 
-Run the following (replace `python` by whatever command of yours leads to Python 3.6 (may be `python3.6 -m venv oop_venv` for instance`)
+Run the following (replace `python` by whatever command of yours leads to Python 3.4 (may be `python3.4 -m venv oop_venv` for instance`)
 ```
 oop-back $ python -m venv oop_venv
 ```
