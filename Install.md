@@ -2,7 +2,7 @@
 
 This project uses python 3.6
 
-The only required step is to install packages. I however highly recommend you work inside a virtual environment.
+The only required step is to install packages listed in `requirements.txt`. I however highly recommend you work inside a virtual environment.
 
 ## Installs
 
