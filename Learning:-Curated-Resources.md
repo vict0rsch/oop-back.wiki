@@ -19,3 +19,8 @@
 
 [Authentification example using Flask-Security](http://examples.flask-admin.org/)
 * [Github](https://github.com/flask-admin/flask-admin/tree/master/examples/auth/)
+
+### Token-Based Auth
+
+[Token-Based Authentication With Flask](https://realpython.com/blog/python/token-based-authentication-with-flask/)
+[repo](https://github.com/realpython/flask-jwt-auth)
