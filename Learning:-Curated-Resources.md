@@ -23,4 +23,4 @@
 ### Token-Based Auth
 
 [Token-Based Authentication With Flask](https://realpython.com/blog/python/token-based-authentication-with-flask/)
-[repo](https://github.com/realpython/flask-jwt-auth)
+* [repo](https://github.com/realpython/flask-jwt-auth)
