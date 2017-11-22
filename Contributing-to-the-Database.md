@@ -27,13 +27,11 @@ For every entity in the branch you were assigned, check the following:
 
 * If the entity exists:
   * You can directly edit the blue, underlined fields
-  * Check the name, website, wikipedia page, long name (for instance TMC is Télévision Monte Carlo)
   * Update the data accordingly (new website, new name etc. for instance iTele -> CNews)
-  * If you are sure the entity should not exist in the database anymore (for instance Pierre Bergé died or some company was sold to a new one), click on the bin on the left of the entity's line. **Triple check that you are deleted the intended entity**!
 
-* If the entity does not exist anymore
+* **If the entity should not exist anymore**
   * If it has been renamed, update it (iTele -> CNews), including website and wikipedia page etc.
-  * If you are sure it does not exist anymore, delete it with the bin image on the left.
+  * If you are sure it does not exist anymore, delete it with the bin image on the left. **Triple check that you are deleting the right entity**!
 
 # Edges
 
