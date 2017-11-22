@@ -18,17 +18,18 @@ Go to the "Entity" page by clicking on the button at the top.
 
 For every entity in the branch you were assigned, check the following:
  
-* **If the Entity does not exist**:
+* **If the Entity does not exist in the Database**:
   * click on the "create" button at the top of the page
   * fill in the fields: name, website, wikipedia page (= "wiki"), long name (for instance TMC is Télévision Monte Carlo)
   * Select "media", "company", "individual" (if you don't know, ask)
   * If the entity is an "individual" that is to say a shareholder, that is to say neither a media nor an intermediate company, you may add other groups they are affiliated to (as Dassault System and Aviation for Serge Dassault)
 
 
-* If the entity still exists:
+* If the entity exists:
   * You can directly edit the blue, underlined fields
   * Check the name, website, wikipedia page, long name (for instance TMC is Télévision Monte Carlo)
-  
+  * Update the data accordingly (new website, new name etc. for instance iTele -> CNews)
+  * If you are sure the entity should not exist in the database anymore (for instance Pierre Bergé died or some company was sold to a new one), click on the bin on the left of the entity's line. **Triple check that you are deleted the intended entity**!
 
 * If the entity does not exist anymore
   * If it has been renamed, update it (iTele -> CNews), including website and wikipedia page etc.
