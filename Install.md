@@ -68,6 +68,10 @@ Be aware however that you do have to run `$ deactivate` to leave the virtualenv.
 
 ## Issues
 
+### Autoenv
+
+https://github.com/kennethreitz/autoenv/issues/41
+
 ### Anaconda
 
 If, running `ipython` or another command you see : 
@@ -82,7 +86,6 @@ If you are using Anaconda, you may see the following issue when running `python 
 > Error: Command '['some/location/oop-back/oop_venv/bin/python', '-Im', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
 
 This message means `ensurepip` is not installed as a python package. The fix is easy: the virtualenv was duely created but without pip because python could not "ensure" its presence. You have to manually install pip as explained : [https://stackoverflow.com/questions/38524856/anaconda-3-for-linux-has-no-ensurepip](https://stackoverflow.com/questions/38524856/anaconda-3-for-linux-has-no-ensurepip). Be careful to have `oop_venv` activated so that the `python` interpreter you use is the virtualenv's not your global one when running `python get-pip.py`
-
 
 
 
