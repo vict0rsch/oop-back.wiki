@@ -7,7 +7,7 @@ The only required step is to install packages listed in `requirements.txt`. I ho
 ## Installs
 
 1. Install [`virtualenv`](https://virtualenv.pypa.io/en/stable/installation/) `$ [sudo] pip install virtualenv`
-2. Install [`autoenv`](https://pypi.python.org/pypi/autoenv) `$ [sudo] pip install autoenv`
+2. Install [`autoenv`](https://pypi.python.org/pypi/autoenv) `$ [sudo] pip install autoenv` or use `brew` on macOS
 
 
 ## Setup
